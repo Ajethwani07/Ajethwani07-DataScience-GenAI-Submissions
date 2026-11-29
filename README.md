@@ -21,7 +21,8 @@ These root-level files are unchanged reference copies of the teaching materials.
 ├── experiments/week_01 … 08/  One independent experiment notebook per week
 ├── report/exploration_log.md  Week-by-week log of exploration and findings for the January report
 ├── data/                      Local datasets (excluded from GitHub)
-└── requirements.txt           Python environment
+├── requirements.txt           Main Python environment (.venv)
+└── requirements-dl.txt        Deep-learning environment (.venv-dl) for 7_01 / 8_01 on an Intel Mac
 ```
 
 ## Progress

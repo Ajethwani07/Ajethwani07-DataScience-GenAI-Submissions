@@ -192,7 +192,7 @@ Each week's independent experiment is in `experiments/week_XX/`.
 
 **Exploration undertaken:**
 
-- Ran 7_X fully. Prepared 7_01 to run locally (Kaggle wasn't reachable from the AI workspace) and fixed its evaluation: test recall had been computed on the last batch only, and early stopping didn't restore the best weights. Added full-test-set sensitivity/specificity/AUC.
+- Ran 7_X fully. Ran 7_01 locally (Intel Mac CPU), after fixing its evaluation: test recall had been computed on the last batch only, and early stopping didn't restore the best weights. Added full-test-set sensitivity/specificity/AUC.
 - Experiment (`week_07_cnn_and_attention_experiment.ipynb`): MLP vs CNN on 8×8 digits, including shifted test images; self-attention from scratch vs PyTorch; permutation equivariance; positional encoding; √dₖ scaling.
 
 **Key observations:**
@@ -220,7 +220,7 @@ Each week's independent experiment is in `experiments/week_XX/`.
 
 **Exploration undertaken:**
 
-- Prepared a corrected 8_01 to run locally (Hugging Face wasn't reachable), and checked it end to end with a tiny offline model.
+- Corrected 8_01 and ran it on a Google Colab T4 GPU.
 - Found and fixed four bugs: the loss reset inside the batch loop, BERT never unfrozen for "fine-tuning", `argmax` over a single logit (always 0), and a reversed label mapping. Added test-set evaluation.
 - Experiment (`week_08_transformers_experiment.ipynb`): a transformer trained from scratch on synthetic reviews where negation depends on word order, compared with bag-of-words models, plus the prediction bug and a parameter-scale comparison.
 

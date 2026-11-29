@@ -26,4 +26,4 @@ The actual datasets are excluded from GitHub using the root `.gitignore` file.
 
 The datasets are kept locally and are not uploaded to the public GitHub repository.
 
-The original course notebooks may need their file paths adjusted to access datasets in this folder.
+The completed copies in `completed/` already read from this folder (`../../data/...`); the original root notebooks are unchanged and expect the files in their own directory.
