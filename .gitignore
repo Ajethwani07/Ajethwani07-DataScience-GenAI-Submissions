@@ -21,3 +21,5 @@ completed/**/*.csv
 # Large datasets downloaded by the Week 7 notebook
 data/chest-xray-pneumonia/
 data/*.zip
+.venv-dl/
+.venv-dl/
