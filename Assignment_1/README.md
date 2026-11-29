@@ -13,7 +13,7 @@ Source: [Michael Mortenson's course repository](https://github.com/MJMortensonWa
 
 ## Completed Work
 
-The completed notebook will be saved here:
+The completed notebook is saved here:
 
 `2_01_data_and_feature_engineering_in_pandas_COMPLETED.ipynb`
 
@@ -23,6 +23,7 @@ The completed notebook will be saved here:
 - Working with dictionaries and lists
 - Data structures and data preparation
 - Handling missing values
+- Exercise: building my own DataFrames and testing what happens when one list is shorter than the others
 
 ## Notes
 

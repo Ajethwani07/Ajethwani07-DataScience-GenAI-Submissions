@@ -10,17 +10,40 @@ https://github.com/MJMortensonWarwick/IB2AD0_Data_Science_GenerativeAI
 
 The original filenames and notebook contents have been retained so that the course materials remain easy to compare with the source repository. The source repository's README identifies its materials as 2025/26 course notebooks.
 
-These are reference copies of the teaching materials. Their presence here does not, by itself, claim that every exercise has been independently completed or every code cell has been rerun.
+These root-level files are unchanged reference copies of the teaching materials. Completed, executed versions are in `completed/`.
 
-## Personal exploration
+## Repository structure
 
-Additional notebooks documenting my own experiments, variations, observations and attempts to apply techniques will be kept separately in an `experiments/` folder as that work develops. The course reference notebooks will remain unchanged where possible.
+```
+├── 1_01 … 8_01 *.ipynb        Original course notebooks (unchanged reference copies)
+├── Assignment_1/              Assignment 1 – completed 2_01 notebook
+├── completed/week_01 … 08/    Completed, executed working copy of every course notebook
+├── experiments/week_01 … 08/  One independent experiment notebook per week
+├── report/exploration_log.md  Week-by-week log of exploration and findings for the January report
+├── data/                      Local datasets (excluded from GitHub)
+└── requirements.txt           Python environment
+```
 
-This distinction will make it easier to use the repository as a record of practical exploration when preparing the module's January report.
+## Progress
+
+| Week | Topic | Completed notebooks | Experiment |
+|---|---|---|---|
+| 1 | Python fundamentals | 11 / 11 | Floats, aliasing, hashing, mutable defaults |
+| 2 | Pandas | 5 / 5 (incl. Assignment 1) | Misleading charts, joins, vectorisation, imputation |
+| 3 | Statistical EDA | 1 / 1 | Robust statistics, significance, multiple testing |
+| 4 | Regression, trees, logistic regression | 3 / 3 (recall task done) | R² definitions, regularisation, CV, calibration |
+| 5 | Random forest, GBDT, hackathon | 2 / 2 (hackathon done) | Credit risk: overfitting, cost thresholds, fairness |
+| 6 | PyTorch and DNNs | 4 / 4 (both DNN exercises done) | Gradients, optimisers, imbalance, initialisation |
+| 7 | CNNs and self-attention | 2 / 2 * | Translation robustness, attention properties |
+| 8 | Transformers and fine-tuning | 1 / 1 * | Word order, positional encoding, transfer-learning scale |
+
+\* `7_01` (Kaggle X-ray data) and `8_01` (Hugging Face BERT/IMDB) download external data, so their completed copies are prepared and corrected to run locally in VS Code. Open them and select **Run All** to generate outputs. Each file lists the fixes made at the top.
+
+In the completed copies, exercise answers are marked **✏️ Completed exercise**. Cells that raise errors on purpose to demonstrate a concept are left as in the original.
 
 ## Working in VS Code
 
-The notebooks are supplied in their original form. Some cells use Google Colab-specific file upload helpers (`google.colab.files`); these will not work directly in VS Code. Where a notebook requires a local dataset, place that dataset in the working directory or update the file path in a personal working copy.
+The notebooks are supplied in their original form. Some cells use Google Colab-specific file upload helpers (`google.colab.files`); these will not work directly in VS Code. The completed copies read datasets from the `data/` folder (`../../data/...`) and do not use Colab helpers.
 
 ## External data files
 

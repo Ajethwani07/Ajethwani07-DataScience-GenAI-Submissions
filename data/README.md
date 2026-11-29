@@ -13,6 +13,7 @@ The actual datasets are excluded from GitHub using the root `.gitignore` file.
 | students.csv | 2_05 | Exploratory Data Analysis |
 | credit_data_final.csv | 5_01 | Random Forest and GBDT |
 | students_two.csv | 5_02 | Modelling Hackathon |
+| chest-xray-pneumonia/ | 7_01 | CNN chest X-rays (downloaded by the notebook via the Kaggle CLI, ~2 GB) |
 
 ## Setup instructions
 
