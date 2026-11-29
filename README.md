@@ -35,7 +35,7 @@ These root-level files are unchanged reference copies of the teaching materials.
 | 5 | Random forest, GBDT, hackathon | 2 / 2 (hackathon done) | Credit risk: overfitting, cost thresholds, fairness |
 | 6 | PyTorch and DNNs | 4 / 4 (both DNN exercises done) | Gradients, optimisers, imbalance, initialisation |
 | 7 | CNNs and self-attention | 2 / 2 * | Translation robustness, attention properties |
-| 8 | Transformers and fine-tuning | 1 / 1 * | Word order, positional encoding, transfer-learning scale |
+| 8 | Transformers and fine-tuning | 1 / 1 (run on Colab GPU) | Word order, positional encoding, transfer-learning scale |
 
 \* `7_01` (Kaggle X-ray data) and `8_01` (Hugging Face BERT/IMDB) download external data, so their completed copies are prepared and corrected to run locally in VS Code. Open them and select **Run All** to generate outputs. Each file lists the fixes made at the top.
 

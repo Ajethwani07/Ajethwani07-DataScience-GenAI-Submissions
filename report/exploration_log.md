@@ -225,6 +225,11 @@ Each week's independent experiment is in `experiments/week_XX/`.
 - Unigram logistic regression: 0.467 (chance); with bigrams: 1.000. Transformer without positions: 0.474 (chance); with positions: 1.000.
 - On the same perfect model, the 8_01 `argmax` rule predicted one class for every review (accuracy 0.497).
 - BERT-base has 109.5M parameters; the 8_01 head is 0.045% of the model; rank-8 LoRA would be 0.27%.
+- **Corrected 8_01, run on a Colab T4 GPU (1,000 training / 1,000 held-out IMDB test reviews):**
+  - frozen BERT + trained head: **64.3%** test accuracy;
+  - fully fine-tuned BERT (3 epochs): **85.9%**, a 21.6-point gain from adapting the backbone.
+  - Fine-tuning loss fell 0.58 → 0.28 → 0.17 over its 3 epochs; the frozen head's loss barely moved (0.693 → ~0.68).
+  - The fine-tuned model classified all four test sentences correctly, including "I expected to hate it, but it was wonderful." (P = 0.976) and "Not good at all." (P = 0.031). The frozen-head model called "This is a great movie!" negative (P = 0.388).
 
 **Potential relevance to report:**
 
