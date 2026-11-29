@@ -205,6 +205,23 @@ Each week's independent experiment is in `experiments/week_XX/`.
 - My attention matched `scaled_dot_product_attention` to 2 × 10⁻⁷. Attention is permutation-equivariant, so pooled outputs are identical for any word order until positional encodings are added.
 - Without √dₖ scaling, the average maximum attention weight reaches 0.97 at dₖ = 1,024 (softmax saturates). With scaling, it stays at ~0.32.
 
+**Seminar notebooks (myWBS):**
+
+- **7_01 salary EDA (`EDA-DP.csv`, 16,534 rows):**
+  - no missing values, but **38.8% of rows are exact duplicates**. These aren't necessarily errors, since there's no record ID;
+  - `salary_in_usd` is right-skewed (median $141k, mean $150k, max $800k, skew 1.49), and the raw `salary` column mixes currencies (up to 30.4M) so it isn't comparable;
+  - average pay rises with experience (EN ~$92k → EX ~$195k);
+  - year and remote ratio barely relate to salary (|ρ| ≤ 0.05).
+- **7_02 loan modelling (`loan_data.csv`, 50,000 rows, 55% approved):**
+
+  | Model | Test macro F1 | Test AUC | Note |
+  |---|---|---|---|
+  | GBDT | 0.885 | 0.961 | best, train 0.891 |
+  | Random forest | 0.884 | 0.956 | train 1.000, overfits |
+  | Logistic regression | 0.835 | 0.920 | underfits |
+
+  Credit score (42%) and debt-to-income (28%) dominate GBDT importance. Before real use, the model would need fairness, cost-threshold, calibration and out-of-time checks, and confirmation that the label is repayment rather than past approval decisions.
+
 **Potential relevance to report:**
 
 - Architectures encode assumptions (locality, order-agnosticism).
