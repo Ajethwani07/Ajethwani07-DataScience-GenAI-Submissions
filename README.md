@@ -34,10 +34,10 @@ These root-level files are unchanged reference copies of the teaching materials.
 | 4 | Regression, trees, logistic regression | 3 / 3 (recall task done) | R² definitions, regularisation, CV, calibration |
 | 5 | Random forest, GBDT, hackathon | 2 / 2 (hackathon done) | Credit risk: overfitting, cost thresholds, fairness |
 | 6 | PyTorch and DNNs | 4 / 4 (both DNN exercises done) | Gradients, optimisers, imbalance, initialisation |
-| 7 | CNNs and self-attention | 2 / 2 * | Translation robustness, attention properties |
+| 7 | CNNs and self-attention | 2 / 2 (7_01 run locally) | Translation robustness, attention properties |
 | 8 | Transformers and fine-tuning | 1 / 1 (run on Colab GPU) | Word order, positional encoding, transfer-learning scale |
 
-\* `7_01` (Kaggle X-ray data) and `8_01` (Hugging Face BERT/IMDB) download external data, so their completed copies are prepared and corrected to run locally in VS Code. Open them and select **Run All** to generate outputs. Each file lists the fixes made at the top.
+`7_01` (Kaggle X-ray data) was run locally and `8_01` (Hugging Face BERT/IMDB) on a Colab T4 GPU. Each file lists the fixes made to the original at the top.
 
 In the completed copies, exercise answers are marked **✏️ Completed exercise**. Cells that raise errors on purpose to demonstrate a concept are left as in the original.
 

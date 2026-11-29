@@ -197,6 +197,10 @@ Each week's independent experiment is in `experiments/week_XX/`.
 
 **Key observations:**
 
+- **Corrected 7_01, run locally (CPU, ~55 min, early stopping after 13 epochs; best weights from epoch 8):**
+  - Training loss fell smoothly (0.20 → 0.02), but validation loss swung between 0.13 and 0.85, because it is computed on only 16 images.
+  - The original evaluation cell's figure (recall 0.979, last batch only) happened to land close to the full-test-set recall of **0.972**. But recall hides the real weakness: **specificity was only 0.607**, so about 92 of 234 healthy patients were flagged as pneumonia, against roughly 11 of 390 pneumonia cases missed.
+  - Accuracy was 0.835 and ROC AUC 0.943. The model ranks cases well, but the 0.5 threshold, together with training data that is 74% pneumonia, pushes it towards predicting pneumonia.
 - On clean digits, MLP and CNN tie (98.0% vs 97.8%). Shifted by 1 pixel: MLP 43.7% vs CNN 72.7%. By 2 pixels: 9.6% vs 35.1%.
 - My attention matched `scaled_dot_product_attention` to 2 × 10⁻⁷. Attention is permutation-equivariant, so pooled outputs are identical for any word order until positional encodings are added.
 - Without √dₖ scaling, the average maximum attention weight reaches 0.97 at dₖ = 1,024 (softmax saturates). With scaling, it stays at ~0.32.
