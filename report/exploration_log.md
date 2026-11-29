@@ -5,7 +5,7 @@ IB2AD0 – Data Science & Generative AI.
 
 This document will support preparation of the January report.
 
-Completed course notebooks are in `completed/week_XX/` (Assignment 1 in `Assignment_1/`).
+Completed course notebooks are in `completed/week_XX/`.
 Each week's independent experiment is in `experiments/week_XX/`.
 
 ---
@@ -54,7 +54,7 @@ Each week's independent experiment is in `experiments/week_XX/`.
 **Exploration undertaken:**
 
 - Completed all exercises:
-  - Assignment 1: DataFrames from lists/dicts, and the effect of a missing item;
+  - 2_01: DataFrames from lists/dicts, and the effect of a missing item;
   - left/inner/right/outer joins, with `indicator=True` to audit what each keeps;
   - markup (and margin) calculated fields, and a < £20 subset;
   - median vs mean aggregation of the sales data.

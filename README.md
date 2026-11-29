@@ -16,7 +16,6 @@ These root-level files are unchanged reference copies of the teaching materials.
 
 ```
 ├── 1_01 … 8_01 *.ipynb        Original course notebooks (unchanged reference copies)
-├── Assignment_1/              Assignment 1 – completed 2_01 notebook
 ├── completed/week_01 … 08/    Completed, executed working copy of every course notebook
 ├── experiments/week_01 … 08/  One independent experiment notebook per week
 ├── report/exploration_log.md  Week-by-week log of exploration and findings for the January report
@@ -30,7 +29,7 @@ These root-level files are unchanged reference copies of the teaching materials.
 | Week | Topic | Completed notebooks | Experiment |
 |---|---|---|---|
 | 1 | Python fundamentals | 11 / 11 | Floats, aliasing, hashing, mutable defaults |
-| 2 | Pandas | 5 / 5 (incl. Assignment 1) | Misleading charts, joins, vectorisation, imputation |
+| 2 | Pandas | 5 / 5 | Misleading charts, joins, vectorisation, imputation |
 | 3 | Statistical EDA | 1 / 1 | Robust statistics, significance, multiple testing |
 | 4 | Regression, trees, logistic regression | 3 / 3 (recall task done) | R² definitions, regularisation, CV, calibration |
 | 5 | Random forest, GBDT, hackathon | 2 / 2 (hackathon done) | Credit risk: overfitting, cost thresholds, fairness |
